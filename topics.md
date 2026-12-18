@@ -2141,6 +2141,7 @@
 
 ## others 
 
+- [l1vmet3s/touchdesigner](https://github.com/l1vmet3s/touchdesigner) - 58 free TouchDesigner modules for live visuals. Start with libraryCTRL: one .tox that brings the rest into your project. Instagram: https://www.instagram.com/l1vmet3s.av
 - [BanhMi93P/watchdogs-nx](https://github.com/BanhMi93P/watchdogs-nx) - Static recompilation of Watch Dogs (Xbox 360, TU1) running natively on Nintendo Switch via ReXGlue and reNut's deko3d backend.
 - [RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9) - USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU
 - [JohnUzoka/portzone-nx](https://github.com/JohnUzoka/portzone-nx) - Switch manager for GitHub game ports that need your own game files
