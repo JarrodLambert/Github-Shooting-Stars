@@ -626,6 +626,7 @@
 
 ## Python 
 
+- [l1vmet3s/touchdesigner](https://github.com/l1vmet3s/touchdesigner) - 58 free TouchDesigner modules for live visuals. Start with libraryCTRL: one .tox that brings the rest into your project. Instagram: https://www.instagram.com/l1vmet3s.av
 - [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) - FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) - Learn AI Engineering! Learn it. Build it. Ship it for others.
 - [henriquesebastiao/downtify](https://github.com/henriquesebastiao/downtify) - Download and listen to your music, playlists, and podcasts, along with album art and metadata
