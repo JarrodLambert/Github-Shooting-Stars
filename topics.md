@@ -1286,7 +1286,6 @@
 
 ## generative-ai 
 
-- [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) - Learn AI Engineering! Learn it. Build it. Ship it for others.
 - [lyogavin/airllm](https://github.com/lyogavin/airllm) - AirLLM 2.8T LLM inference with single 4GB GPU
 - [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) - Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
 - [steven2358/awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) - A curated list of modern Generative Artificial Intelligence projects and services
@@ -2141,6 +2140,7 @@
 
 ## others 
 
+- [cookedagain/Royal-Ripper](https://github.com/cookedagain/Royal-Ripper) - Royal Ripper - TV catch-up ripper for 7plus, 9Now, ABC iView, SBS On Demand and 10
 - [l1vmet3s/touchdesigner](https://github.com/l1vmet3s/touchdesigner) - 58 free TouchDesigner modules for live visuals. Start with libraryCTRL: one .tox that brings the rest into your project. Instagram: https://www.instagram.com/l1vmet3s.av
 - [BanhMi93P/watchdogs-nx](https://github.com/BanhMi93P/watchdogs-nx) - Static recompilation of Watch Dogs (Xbox 360, TU1) running natively on Nintendo Switch via ReXGlue and reNut's deko3d backend.
 - [RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9) - USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU
