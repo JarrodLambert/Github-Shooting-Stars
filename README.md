@@ -154,6 +154,7 @@
 
 ## C++ 
 
+- [BanhMi93P/pc2nx](https://github.com/BanhMi93P/pc2nx) - Static recompiler translating 32-bit PC games (x86-32 / Win32 / Direct3D 9) into native Nintendo Switch ARM64 homebrew (.nro) with a standalone deko3d GPU backend.
 - [BanhMi93P/watchdogs-nx](https://github.com/BanhMi93P/watchdogs-nx) - Static recompilation of Watch Dogs (Xbox 360, TU1) running natively on Nintendo Switch via ReXGlue and reNut's deko3d backend.
 - [aks796/Vista](https://github.com/aks796/Vista) - PlayStation Vita games on the Nintendo Switch, running natively
 - [Alxdreee/TYPE-2](https://github.com/Alxdreee/TYPE-2) - Touch-capacitive polyphonic synthesizer powered by ESP32-S3
@@ -654,7 +655,7 @@
 - [dylanroscover/Embody](https://github.com/dylanroscover/Embody) - The most comprehensive MCP toolkit for TouchDesigner
 - [function-store/FNSTools](https://github.com/function-store/FNSTools) - TouchDesigner workflow tools and UX improvements and more
 - [cnbjjj/td-rag](https://github.com/cnbjjj/td-rag) - A local Retrieval-Augmented Generation (RAG) system for answering questions about TouchDesigner using wiki pages, tutorials, and other structured or semi-structured content. Powered by FAISS and local
-- [dotsimulate/TDFam](https://github.com/dotsimulate/TDFam) - TouchDesigner custom operator families — TAB menu integration, manifests, placement, stubs, and updates in one .tox component.
+- [dotsimulate/TDXFam](https://github.com/dotsimulate/TDXFam) - Make custom operator families for TouchDesigner: your own tab in the OP Create menu, with manifests, stubs, updates and a Studio to build and release them.
 - [joshuaboniface/rffmpeg](https://github.com/joshuaboniface/rffmpeg) - rffmpeg: remote SSH FFmpeg wrapper tool
 - [roboflow/rf-detr](https://github.com/roboflow/rf-detr) - RF-DETR is a real-time object detection and segmentation model architecture developed by Roboflow, SOTA on COCO, designed for fine-tuning. [ICLR 2026]
 - [christian-byrne/audio-separation-nodes-comfyui](https://github.com/christian-byrne/audio-separation-nodes-comfyui) - Separate stems (vocals, bass, drums, other) from audio. Recombine, tempo match, slice/crop audio
