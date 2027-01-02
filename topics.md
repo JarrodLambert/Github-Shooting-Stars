@@ -1457,6 +1457,7 @@
 - [frenck/awesome-home-assistant](https://github.com/frenck/awesome-home-assistant) - A curated list of amazingly awesome Home Assistant resources.
 - [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) - Ultimate camera streaming application and universal low-latency media gateway
 - [hassio-addons/app-plex](https://github.com/hassio-addons/app-plex) - Plex Media Server - Home Assistant Community Apps
+- [jacklandrin/OnlySwitch](https://github.com/jacklandrin/OnlySwitch) - 👑 The all-in-one macOS menu bar companion: customizable controls, system monitor, AI Agent, Shortcuts, widgets, remote control, and more.
 - [mikeroyal/Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) - Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automati
 
 ## homebrew 
@@ -2142,6 +2143,7 @@
 
 ## others 
 
+- [BanhMi93P/pc2nx](https://github.com/BanhMi93P/pc2nx) - Static recompiler translating 32-bit PC games (x86-32 / Win32 / Direct3D 9) into native Nintendo Switch ARM64 homebrew (.nro) with a standalone deko3d GPU backend.
 - [zarazhangrui/codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) - A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.
 - [mattpocock/skills](https://github.com/mattpocock/skills) - Skills for Real Engineers. Straight from my .agents directory.
 - [carteakey/alvidaa](https://github.com/carteakey/alvidaa) - alvidaa - a self-installing home-screen launcher for Hisense VIDAA TVs, and root path(s) for 2024+ VIDAA firmware
@@ -2210,7 +2212,7 @@
 - [theexperiential/Artio](https://github.com/theexperiential/Artio) - Pixel (perfect) maps in TouchDesigner
 - [DarienBrito/EssentiaTD](https://github.com/DarienBrito/EssentiaTD) - TouchDesigner CHOP plugins powered by Essentia for real-time audio analysis
 - [igalabs/TD-Remote-Tools](https://github.com/igalabs/TD-Remote-Tools) - Tools for working with TouchDesigner on mobile devices
-- [dotsimulate/TDFam](https://github.com/dotsimulate/TDFam) - TouchDesigner custom operator families — TAB menu integration, manifests, placement, stubs, and updates in one .tox component.
+- [dotsimulate/TDXFam](https://github.com/dotsimulate/TDXFam) - Make custom operator families for TouchDesigner: your own tab in the OP Create menu, with manifests, stubs, updates and a Studio to build and release them.
 - [pippinbarr/SNAKISMS](https://github.com/pippinbarr/SNAKISMS) - Snake isms
 - [joshuaboniface/rffmpeg](https://github.com/joshuaboniface/rffmpeg) - rffmpeg: remote SSH FFmpeg wrapper tool
 - [Nelectra/Heliotrax-reference-firmware](https://github.com/Nelectra/Heliotrax-reference-firmware) - 
